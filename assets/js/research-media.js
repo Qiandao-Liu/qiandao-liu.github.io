@@ -51,12 +51,12 @@ document.addEventListener('visibilitychange', () => {
   });
 });
 
-// Keep homepage publication author lists to one line, using the longest prefix
+// Keep homepage research author lists to one line, using the longest prefix
 // that still leaves room for "et al." when the full list would wrap.
-const publicationAuthorLists = [...document.querySelectorAll(
-  '.home-page .research-list--publications .research-entry__authors p'
+const homepageAuthorLists = [...document.querySelectorAll(
+  '.home-page :is(.research-list--publications, .research-list--preparation) .research-entry__authors p'
 )];
-publicationAuthorLists.forEach(list => {
+homepageAuthorLists.forEach(list => {
   list.dataset.fullAuthors = list.innerHTML;
   list.dataset.fullAuthorsText = list.textContent.trim();
 });
@@ -67,8 +67,8 @@ const fitsOnOneLine = element => {
   return element.getBoundingClientRect().height <= lineHeight * 1.25;
 };
 
-const foldPublicationAuthors = () => {
-  publicationAuthorLists.forEach(list => {
+const foldAuthorLists = () => {
+  homepageAuthorLists.forEach(list => {
     list.innerHTML = list.dataset.fullAuthors;
     list.classList.remove('research-entry__authors--folded');
     list.removeAttribute('aria-label');
@@ -93,9 +93,9 @@ const foldPublicationAuthors = () => {
 let authorFoldFrame;
 const scheduleAuthorFold = () => {
   cancelAnimationFrame(authorFoldFrame);
-  authorFoldFrame = requestAnimationFrame(foldPublicationAuthors);
+  authorFoldFrame = requestAnimationFrame(foldAuthorLists);
 };
-foldPublicationAuthors();
+foldAuthorLists();
 window.addEventListener('resize', scheduleAuthorFold);
 if (document.fonts) document.fonts.ready.then(scheduleAuthorFold);
 
