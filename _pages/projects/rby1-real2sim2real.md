@@ -25,7 +25,7 @@ report_url: https://www.worldlabs.ai/blog/real-to-sim-to-real
 </div>
 
 <section class="research-project__text">
-  <p>At SceniX (World Labs), I led the <strong>power-cord manipulation task with RB-Y1</strong> as part of the team's Real2Sim2Real effort and served as the technical lead for a POC collaboration with Samsung Robotics. The work involved coordinating two robot arms to manipulate a flexible power cord around a refrigerator and precisely insert a water hose into its port.</p>
+  <p>At SceniX (World Labs), I lead the manipulation task using RB-Y1 as part of the team's Real2Sim2Real effort. I also served as the technical lead for a POC collaboration with Samsung Robotics. The work involved coordinating robot arms to manipulate flexible power cord around fridge, and precisely insert water hose into fridge port.</p>
 </section>
 
 For the complete methodology and results across robots and tasks, see [Building Worlds That Train Robots](https://www.worldlabs.ai/blog/real-to-sim-to-real).
