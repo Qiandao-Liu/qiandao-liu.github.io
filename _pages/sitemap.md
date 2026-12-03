@@ -18,7 +18,7 @@ A curated guide to the public pages on this site. Search engines can use the [XM
 
 ## Research
 
-- [From Hand to Hand: WUDI and OTHER](https://emprise.cs.cornell.edu/wudi/)
+- [From Hand to Hand: WUDI and OTHER](https://qiandao-liu.github.io/wudi/)
 - [Real-to-sim-to-real for robot learning]({{ base_path }}/projects/rby1-real2sim2real/)
 
 ## Course Projects
