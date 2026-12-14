@@ -1,7 +1,7 @@
 [
   {
     "id": "bathemax",
-    "section": "review",
+    "section": "publications",
     "title": "BatheMax: A Full-Stack System for Contact-Rich Full-Body Bed Bathing",
     "status": "Robotics: Science and Systems (RSS) 2027 · Under Review",
     "authors": "Rishabh Madan\\*, [**Qiandao Liu**](https://qiandao-liu.github.io/)\\*, Debajyoti Dasgupta, Samantha Saak, Ben Dodson, Kapil Gangwar, [Tapomayukh Bhattacharjee](https://sites.google.com/site/tapomayukh)",
@@ -105,7 +105,7 @@
   },
   {
     "id": "pub2",
-    "section": "review",
+    "section": "publications",
     "title": "Long-horizon Dressing with T-shirts using Learned Cloth Bunching and Force-limited Diffusion Policies",
     "url": "/projects/assistive-dressing/",
     "status": "IEEE Robotics and Automation Letters (RA-L) · Under Review",

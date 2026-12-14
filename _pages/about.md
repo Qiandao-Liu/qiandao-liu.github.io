@@ -21,10 +21,6 @@ My research lies at the intersection of robotics, learning, and control. I focus
 
 {% include research-list.html section="publications" %}
 
-## Under Review
-
-{% include research-list.html section="review" %}
-
 ## Community Service
 
 {% include community-service.html %}
