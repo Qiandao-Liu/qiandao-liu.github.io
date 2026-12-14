@@ -54,7 +54,7 @@ document.addEventListener('visibilitychange', () => {
 // Keep homepage research author lists to one line, using the longest prefix
 // that still leaves room for "et al." when the full list would wrap.
 const homepageAuthorLists = [...document.querySelectorAll(
-  '.home-page :is(.research-list--publications, .research-list--preparation) .research-entry__authors p'
+  '.home-page :is(.research-list--publications, .research-list--review, .research-list--preparation) .research-entry__authors p'
 )];
 homepageAuthorLists.forEach(list => {
   list.dataset.fullAuthors = list.innerHTML;

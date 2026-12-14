@@ -1,5 +1,14 @@
 [
   {
+    "id": "bathemax",
+    "section": "review",
+    "title": "BatheMax: A Full-Stack System for Contact-Rich Full-Body Bed Bathing",
+    "status": "RSS 2027 · Under Review",
+    "authors": "Rishabh Madan, **Qiandao Liu**, Debajyoti Dasgupta, Samantha Saak, Ben Dodson, Kapil Gangwar, Tapomayukh Bhattacharjee",
+    "gif": "/images/research/bathemax.gif",
+    "speed": "2×"
+  },
+  {
     "id": "pub4",
     "section": "publications",
     "title": "From Hand to Hand: A Shared Wearable Interface and Functional Benchmark for Dexterous Manipulation",
