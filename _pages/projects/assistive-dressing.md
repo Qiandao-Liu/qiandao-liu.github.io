@@ -18,5 +18,3 @@ research_id: pub2
 ## Overview
 
 This work studies long-horizon robot-assisted dressing with T-shirts, combining learned cloth bunching with force-limited diffusion policies.
-
-Research in collaboration with [Pranav N. Thakkar](https://pranavnnt.github.io/) and the authors listed above.
