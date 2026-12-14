@@ -12,8 +12,7 @@
 }
 .research-entry:last-child { border-bottom: 0; margin-bottom: 0; }
 .research-entry__media { position: relative; aspect-ratio: 16 / 10; overflow: hidden; border-radius: 8px; }
-.page__content .research-entry__media video,
-.page__content .research-entry__media img {
+.page__content .research-entry__media video {
   display: block;
   width: 100%;
   height: 100%;

@@ -4,16 +4,12 @@
   {% assign listing_title = publication.listing_title | default: publication.title %}
   <article class="research-entry" id="{{ publication.id }}">
     <div class="research-entry__media">
-      {% if publication.gif %}
-      <img loading="lazy" src="{{ publication.gif | relative_url }}" alt="{{ listing_title | escape }} demonstration">
-      {% else %}
       <video muted loop playsinline preload="none" width="{{ publication.video_width | default: 640 }}" height="{{ publication.video_height | default: 360 }}"{% if publication.playback_rate %} data-playback-rate="{{ publication.playback_rate }}"{% endif %}
         poster="{{ publication.poster | relative_url }}"
         aria-label="Video preview: {{ listing_title | escape }}">
         <source src="{{ publication.preview | relative_url }}" type="video/mp4">
         Your browser does not support embedded video.
       </video>
-      {% endif %}
       {% if publication.speed %}<span class="research-entry__speed">{{ publication.speed }}</span>{% endif %}
     </div>
     <div class="research-entry__body">
