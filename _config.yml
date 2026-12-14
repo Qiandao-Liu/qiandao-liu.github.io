@@ -50,7 +50,6 @@ author:
   bitbucket        : # Username - Update with your username on the site
   codepen          : # Username
   dribbble         : # Username
-  github           : "Qiandao-Liu"
   kaggle           : # Username
   stackoverflow    : # User number or user number and name (i.e., use "1" or "1/jeff-atwood")    
 
@@ -147,7 +146,6 @@ social:
     - Dexterous manipulation
     - Assistive robotics
   links:
-    - "https://github.com/Qiandao-Liu"
     - "https://www.linkedin.com/in/qiandao-liu-11a3682b3/"
 
 
